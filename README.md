@@ -2,7 +2,6 @@
 
 [![License: MIT](https://img.shields.io/github/license/Cyrald/GostBuilder)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
 GostBuilder — настольное приложение, которое преобразует документ в формате Markdown в документ Microsoft Word (`.docx`), оформленный в соответствии с выбранным ГОСТ.
 
